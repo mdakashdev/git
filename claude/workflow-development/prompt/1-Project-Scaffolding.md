@@ -1,3 +1,38 @@
+# Step 
+
+make one project folder like (hrms-app)
+
+then open cluade in `hrms-app` folder
+
+then put down prompt 
+
+# old prompt; working now. 
+
+- akta project folder create korechi - then sekhane claude diye prompt dilam.
+
+i want to project scaffolding using tech (Backend: NestJS+prisma, Frontend:Nuxt+TS, DB:PSQL, UI: Tailwind)
+
+only scaffolding without docker or any implementation.
+
+just run backend and frontend that stack. if need then i will correct that later
+
+this scaffolding need for this srs - @doc/HRMS-SRS.pdf
+
+
+## Expected Result
+
+then i got 2 folder and 1 file (`Backend`, `Frontend`) , and `README.md`
+
+```text
+Backend (http://localhost:4000/api/v1/health, Swagger at /api/docs):
+cd backend && cp .env.example .env && npm run start:dev
+
+Frontend (http://localhost:3000):
+cd frontend && cp .env.example .env && npm run dev
+```
+
+---
+
 # Task: Project Scaffolding Only
 
 I want to create the initial project scaffolding for an HRMS application based on the following SRS document:
