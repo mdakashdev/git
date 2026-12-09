@@ -3,7 +3,8 @@ Make one lifecycle to develop easily using AI, after that I will make skill and 
 
 
 
-## Need Step 
+## Need Step to develop project using AI workflow 
+
 1. make project scaffolding -> @prompt/1-Project-Scaffolding.md
 2. make layout skeleton / blank layout -> @prompt/2-Layout-Skeleton.md
 3. make product backlog -> @prompt/3-Product-Backlog.md
@@ -12,6 +13,8 @@ Make one lifecycle to develop easily using AI, after that I will make skill and 
 6. make sprint plan (using only prompt `go sprint-1`)
 7. fix (or feedback (or design change (or stories change))) then kivabe eita thik korbo  
 
+
+---
 
 
 
