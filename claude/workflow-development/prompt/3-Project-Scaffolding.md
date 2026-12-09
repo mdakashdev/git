@@ -1,5 +1,7 @@
 # Step 
 
+Scaffolding - only scaffolding without docker or any implementation. just run backend and frontend that stack. if need then i will correct that later
+
 make one project folder like (hrms-app)
 
 then open cluade in `hrms-app` folder

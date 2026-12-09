@@ -15,6 +15,21 @@
 - এই ধাপে Reference Design-এর Screenshot বা Figma Design অবশ্যই AI-কে দেবেন। শুধু বর্ণনা দিলে AI অনেক সময় নিজের মতো Design তৈরি করে ফেলতে পারে।
 
 
+## scope
+
+template / layout design
+
+amra akta design niye jodi kaj kori, sei design er bivinno part gulo alada alada korbo. like - form, list, button, navigation,
+modal, etc
+
+then sei design er akta token file baniye nibo. and jei sprint a jeta niye kaj korbo, seita as a reference hisabe folder theke dekhbe
+
+but sei stories er context onujai page a design or necassiry jinish bosabe or kaj korbe. but design system ta follow korbe.
+
+design system er kono text, context copy korbe na.
+
+like - make one folder - `docs/design` er vitor e file gulo rakhbo.
+
 ---
 
 # Task: Create Blank Application Layout Skeleton Only
