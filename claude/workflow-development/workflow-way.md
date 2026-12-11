@@ -1,5 +1,10 @@
 # My practical experience 
 
+
+> niche ja likhechi, ei vabe akta kaj korechi, AI workflow niye.
+
+
+
 First product niye think korechi 
 
 then design 
