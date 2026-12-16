@@ -30,7 +30,7 @@ design system er kono text, context copy korbe na.
 
 like - make one folder - `docs/design` er vitor e file gulo rakhbo.
 
----
+--- below prompt
 
 # Task: Create Blank Application Layout Skeleton Only
 

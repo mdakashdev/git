@@ -2,9 +2,17 @@
 
 my target claude md file banano 
 
-sekhane nicher section gulo thakbe 
+ja diye ami cai, eikhane track ki ki rakhbo. 
 
-1. sprint 1,2, are locked
+application ta ki tar describe one line a.
+
+
+
+
+
+sekhane nicher section gulo thakbe
+
+1. lock sprint (jei sprint gulo hoye jabe seigulo lock hobe change hobe na like sprint 1,2, are locked)
 2. Rules
 3. current sprint
 4. project-level open question
@@ -15,6 +23,42 @@ sekhane nicher section gulo thakbe
 
 
 so, sprint plan create korar jonno akta section thakbe. 
+
+
+> akta prompt er structue always same asar jonno akta master template lagbe, ja always seita follow korbe 
+
+> template korar somay mathai rakte hobe, sorboccho dynamic hoccke kina.
+
+Example : project docs/template/CLAUDE-MASTER-TEMPLATE.md ei name a akta file korbo then sekhane formate ta rakhbo.
+
+
+## Result / Output 
+
+- application ta ki tar summary
+- Source of truth 
+- Sprint scope and breakdown
+- User story organization and ID convention
+- Sprint plan file convention
+- Project directory structure
+- Sprints (none yet) are locked
+  - Locked Sprint protection rules
+- Current Sprint
+  - Project-level open issues
+- How we work
+  - Commands
+  - Sprint plan file rules
+  - Status legend
+  - Decisions and open questions
+  - Workflow
+  - Sprint completion and locking
+  - Locked-file exceptions
+  - Sync
+  - Golden rule
+
+Sprint scope and breakdown ta ki ato big dorkar ache, because already to backlog/product-backlog.md file sob breakdown 
+ache, tahole abar cluade.md file redundency i think need nai.
+
+
 
 ---
 
@@ -27,40 +71,22 @@ Read the following project files before creating the document:
 - `docs/stories/` (all existing Sprint user stories)
 - Existing project structure and relevant `CLAUDE.md` files, if available.
 
-Create or update the root `CLAUDE.md` using the exact structure, formatting style, and level of detail of my provided HRMS `CLAUDE.md` example.
+Create or update the root CLAUDE.md file
 
-## Required Structure
+## Master Template (Mandatory)
 
-Follow this exact section order:
+Read and strictly follow `docs/template/CLAUDE-MASTER-TEMPLATE.md` when creating or updating the root `CLAUDE.md`.
 
-1. Project title and overview
-2. Source of truth
-3. Sprint scope and breakdown
-4. User story organization and ID convention
-5. Sprint plan file convention
-6. Project directory structure
-7. `## Sprints (none yet) are locked`
-    - Locked Sprint records (when applicable)
-    - Locked Sprint protection rules
-8. `## Current Sprint`
-    - Current Sprint number and name
-    - Overall status
-    - Plan file reference
-    - Project-level open issues
-9. `## How we work`
-    - Commands table
-    - Sprint plan file rules
-    - Status legend
-    - Decisions and open questions
-    - Workflow
-    - Sprint completion and locking rules
-    - Locked-file exception rules
-    - Sync rules
-    - Golden rule
+The Master Template defines the exact headings, section order, formatting, and hierarchy.
+
+- Do not rename, rephrase, add, remove, merge, split, or reorder any section or subsection.
+- Preserve the exact wording, capitalization, and heading hierarchy.
+- Project-specific content may vary, but the document structure must remain identical.
+- Before saving, verify the completed `CLAUDE.md` against the Master Template.
 
 ## Important Requirements
 
-- Match my example's Markdown formatting, headings, tables, lists, blockquotes, and HTML comments where applicable.
+- Follow consistent Markdown formatting for headings, tables, lists, blockquotes, and HTML comments where applicable.
 - Keep the document concise but complete.
 - Use actual project information from the repository. Never invent SRS requirements, Sprint scope, stories, decisions, statuses, file paths, commit hashes, or tags.
 - Determine the total number of Sprints and MVP / Full Version breakdown from `docs/backlog/product-backlog.md`.
@@ -81,5 +107,4 @@ After creating it, report:
 - Any information that could not be verified.
 
 Do not start any Sprint or implementation work.
-
 
