@@ -39,8 +39,9 @@ example-CLAUDE-MASTER-TEMPLATE.md file. ja diye ami claude.md file create korech
 6. make stories -> @prompt/6-User-Stories.md
 7. make claude.md -> @prompt/7-Claude.md
 8. make sprint plan (using only prompt `go sprint-1`)
-9. fix (or feedback (or design change (or stories change))) then kivabe eita thik korbo  
-10. Docker (implement later)
+9. start sprint task
+10. fix (or feedback (or design change (or stories change))) then kivabe eita thik korbo  
+11. Docker (implement later)
 
 
 ---
@@ -51,11 +52,13 @@ akta file create hobe - so prompt hobe controlled instruction. like ami caitechi
 sei file a 5 ta section thakbe, er baire kichu thakbe na.
 
 
-
+3. scaffolding create - done
+4. layout skelton - done
+5. product backlog - done
 6. user stories create kora - done
 7. claude create - done
 8. make sprint plan - done
-
+9. start sprint task - done
 
 # Example
 

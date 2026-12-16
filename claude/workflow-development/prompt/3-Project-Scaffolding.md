@@ -12,13 +12,13 @@ then put down prompt
 
 - akta project folder create korechi - then sekhane claude diye prompt dilam.
 
-i want to project scaffolding using tech (Backend: NestJS+prisma, Frontend:Nuxt+TS, DB:PSQL, UI: Tailwind)
+i want to project scaffolding using tech (Backend: NestJS+prisma, Frontend:Next+TS, DB:PSQL, UI: Tailwind)
 
 only scaffolding without docker or any implementation.
 
 just run backend and frontend that stack. if need then i will correct that later
 
-this scaffolding need for this srs - @doc/HRMS-SRS.pdf
+this scaffolding need for this srs - @docs/HRMS-SRS.pdf
 
 
 ## Expected Result
@@ -33,92 +33,81 @@ Frontend (http://localhost:3000):
 cd frontend && cp .env.example .env && npm run dev
 ```
 
+# Summary
+
+ami new prompt diye kaj korechi, proven and expected output peyechi - backend, frontend, readme.md file 
+
+so, ami readme.md file dekhe frontend and backend run kore dekhechi and run hoyeche.
+
+
 ---
 
-# Task: Project Scaffolding Only
+# Task: Initial Project Scaffolding Only
 
-I want to create the initial project scaffolding for an HRMS application based on the following SRS document:
-
-`@doc/HRMS-SRS.pdf`
+Create the initial project scaffolding for an HRMS application based on @docs/HRMS-SRS.pdf.
 
 ## Technology Stack
 
-**Backend**
+- Backend: NestJS + TypeScript + Prisma
+- Frontend: Next.js + TypeScript + Tailwind CSS
+- Database: PostgreSQL
 
-- NestJS
-- TypeScript
-- Prisma ORM
+## Requirements
+- Initialize separate backend/ and frontend/ applications.
+- Configure Prisma for PostgreSQL using environment variables.
+- Add necessary .env.example files.
+- Keep the default framework starter functionality.
+- Use standard framework conventions and minimal folder structures.
+- Ensure both applications can run independently.
 
-**Frontend**
+## Root README.md
 
-- Nuxt
-- TypeScript
-- Tailwind CSS
+Create a `README.md` file in the project root.
 
-**Database**
+The README must document:
 
-- PostgreSQL
+### 1. Project Overview
+- Project name and technology stack.
 
-## Scope
+### 2. Project Structure
+- Show the actual generated directory structure.
+- Briefly describe important directories and configuration files.
+- Include relevant technology versions.
 
-Create ONLY the initial project scaffolding.
+### 3. Database Setup
+- Explain how to configure PostgreSQL.
+- Document the required DATABASE_URL environment variable.
+- Include the database creation command if applicable.
 
-### Backend
+### 4. Run Instructions
+- Backend installation and startup commands.
+- Frontend installation and startup commands.
+- Local development URLs.
 
-- Initialize a NestJS project.
-- Configure TypeScript.
-- Install and configure Prisma.
-- Configure PostgreSQL connection using environment variables.
-- Create a clean and minimal folder structure.
-- Ensure the backend application can start successfully.
+### 5. Prisma Commands
+- Document the available Prisma scripts and their purposes.
 
-### Frontend
+Keep the README concise and accurate.
+Document only files, scripts, versions and configurations that actually exist.
+Do not invent or claim that anything has been configured if it has not.
+- Update the README.md whenever the actual project structure, scripts or configuration changes during scaffolding.
 
-- Initialize a Nuxt project.
-- Configure TypeScript.
-- Install and configure Tailwind CSS.
-- Create a clean and minimal folder structure.
-- Ensure the frontend application can start successfully.
+## Restrictions
+- Scaffolding only. No HRMS business logic or feature implementation.
+- No Prisma models or database migrations.
+- No authentication, authorization, or HRMS UI.
+- No Docker, CI/CD or deployment configuration.
+- Do not implement SRS requirements yet.
 
-### Project Structure
-
-- Keep backend and frontend organized separately.
-- Add appropriate `.env.example` files.
-- Add basic project documentation if necessary.
-
-## Strict Restrictions
-
-DO NOT:
-
-- Implement any business logic.
-- Create API endpoints for HRMS features.
-- Create database models based on the SRS.
-- Implement authentication or authorization.
-- Create any HRMS pages or components.
-- Implement any feature or functionality.
-- Create Docker or Docker Compose configuration.
-- Generate unnecessary boilerplate.
-
-## SRS Usage
-
-Read the SRS only to understand the project's general context.
-
-Do not implement any requirements from the SRS at this stage.
+Read the SRS only for general project context.
 
 ## Verification
+- Install dependencies.
+- Verify Prisma configuration.
+- Verify both backend and frontend start successfully.
+- Report the final project structure and run commands.
+- Verify that the root README.md accurately reflects the generated project structure and run instructions.
 
-After scaffolding:
+Stop after scaffolding. Wait for my next instruction.
 
-1. Install dependencies.
-2. Verify the backend starts successfully.
-3. Verify the frontend starts successfully.
-4. Report any missing environment configuration.
-5. Show the final project structure.
 
-## Completion Criteria
-
-The task is complete only when both backend and frontend can run successfully.
-
-Do not proceed to layout development, user stories, sprint planning, or feature implementation.
-
-Wait for my next instruction.
